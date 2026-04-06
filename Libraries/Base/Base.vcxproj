@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Server_Debug_In_Release|x64">
+      <Configuration>Server_Debug_In_Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Server_Debug|x64">
+      <Configuration>Server_Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Server_Release|x64">
+      <Configuration>Server_Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <UseNativeEnvironment>true</UseNativeEnvironment>
+    <ProjectGuid>{44EF9F91-6330-48CF-98FB-375640F6E84F}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>Base</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Server_Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <EnableUnitySupport>false</EnableUnitySupport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Server_Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+    <EnableUnitySupport>false</EnableUnitySupport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Server_Debug_In_Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <EnableUnitySupport>false</EnableUnitySupport>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Server_Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Server_Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Server_Debug_In_Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Server_Debug|x64'">
+    <OutDir>$(SolutionDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)Build\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Server_Release|x64'">
+    <OutDir>$(SolutionDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)Build\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Server_Debug_In_Release|x64'">
+    <OutDir>$(SolutionDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)Build\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Server_Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;NDEBUG;_LIB;DEBUG_IN_RELEASE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>true</SDLCheck>
+      <PrecompiledHeaderFile>Base.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>./;../ThirdParty/packages/include;../ThirdParty/packages/include//openxlsx;../ThirdParty/packages/include//openxlsx/external;../ThirdParty/packages/include//openxlsx/headers;../ThirdParty/wxWidgets/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <MinimalRebuild>false</MinimalRebuild>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <UnityFilesDirectory>$(SolutionDir)Build\$(Platform)\$(Configuration)\$(ProjectName)\</UnityFilesDirectory>
+      <CombineFilesOnlyFromTheSameFolder>true</CombineFilesOnlyFromTheSameFolder>
+      <DisableSpecificWarnings>26110;26115;26439;26441;26451;26495;26812;28251;4819;;4200;4068</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Server_Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>true</SDLCheck>
+      <PrecompiledHeaderFile>Base.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>./;../ThirdParty/jsoncpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <ExceptionHandling>SyncCThrow</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <UnityFilesDirectory>$(SolutionDir)Build\$(Platform)\$(Configuration)\$(ProjectName)\</UnityFilesDirectory>
+      <CombineFilesOnlyFromTheSameFolder>true</CombineFilesOnlyFromTheSameFolder>
+      <DisableSpecificWarnings>26110;26115;26439;26441;26451;26495;26812;28251</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Server_Debug_In_Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>Disabled</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>GAME_SERVER;_CRT_SECURE_NO_WARNINGS;NDEBUG;_WINDOWS;_LIB;DEBUG_IN_RELEASE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>true</SDLCheck>
+      <PrecompiledHeaderFile>Base.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>./;../ThirdParty/packages/include;../ThirdParty/packages/include/openxlsx;../ThirdParty/packages/include/openxlsx/headers;../ThirdParty/packages/include/openxlsx/external;../ThirdParty/wxWidgets/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <ExceptionHandling>Async</ExceptionHandling>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <UnityFilesDirectory>$(SolutionDir)Build\$(Platform)\$(Configuration)\$(ProjectName)\</UnityFilesDirectory>
+      <CombineFilesOnlyFromTheSameFolder>true</CombineFilesOnlyFromTheSameFolder>
+      <DisableSpecificWarnings>26110;26115;26439;26441;26451;26495;26812;28251;4200;4244;4267;4819;4068</DisableSpecificWarnings>
+      <LanguageStandard_C>Default</LanguageStandard_C>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Base.h" />
+    <ClInclude Include="BehaviorTree\BT_Builder.h" />
+    <ClInclude Include="BehaviorTree\BT_Composite.h" />
+    <ClInclude Include="BehaviorTree\BT_Decorator.h" />
+    <ClInclude Include="BehaviorTree\BT_Task.h" />
+    <ClInclude Include="Calendar\Calendar.h" />
+    <ClInclude Include="Console\Console.h" />
+    <ClInclude Include="Console\CursesTerminal.h" />
+    <ClInclude Include="Core\CmdTarget.h" />
+    <ClInclude Include="Core\Container.h" />
+    <ClInclude Include="CrashDump\CrashDumpHandler.h" />
+    <ClInclude Include="Crypto\Crypto.h" />
+    <ClInclude Include="Crypto\Jwt.h" />
+    <ClInclude Include="Excel\ValueType.h" />
+    <ClInclude Include="Excel\Sheet-Common.h" />
+    <ClInclude Include="Excel\Sheet-Const.h" />
+    <ClInclude Include="Excel\Sheet-Enum.h" />
+    <ClInclude Include="Excel\XLSXReader.h" />
+    <ClInclude Include="Json\JsonWrapper.h" />
+    <ClInclude Include="ObjID\ContentID.h" />
+    <ClInclude Include="Core\Dir.h" />
+    <ClInclude Include="Core\EnumHelper.h" />
+    <ClInclude Include="Core\FileSystem.h" />
+    <ClInclude Include="Core\Int2Type.h" />
+    <ClInclude Include="Core\KeyManager.h" />
+    <ClInclude Include="Core\Multiplexer.h" />
+    <ClInclude Include="ObjID\ObjID64.h" />
+    <ClInclude Include="Core\PerformanceTimer.h" />
+    <ClInclude Include="Core\ProtocolBlock.h" />
+    <ClInclude Include="Core\SpinLock.h" />
+    <ClInclude Include="String\String.h" />
+    <ClInclude Include="Core\Vector3.h" />
+    <ClInclude Include="Core\ZipHelper.h" />
+    <ClInclude Include="DefType.h" />
+    <ClInclude Include="CrashDump\CrashHandler.h" />
+    <ClInclude Include="Core\EnumHash.h" />
+    <ClInclude Include="Core\Instance.h" />
+    <ClInclude Include="Json\JsonHelper.h" />
+    <ClInclude Include="Core\MASK.h" />
+    <ClInclude Include="Core\MemoryLeak.h" />
+    <ClInclude Include="Core\ObjectPool.h" />
+    <ClInclude Include="ObjID\ObjID.h" />
+    <ClInclude Include="Core\ProcessLock.h" />
+    <ClInclude Include="Core\RandomDevice.h" />
+    <ClInclude Include="Core\RangeAdapter.h" />
+    <ClInclude Include="Core\RealTimeClock.h" />
+    <ClInclude Include="Core\Rect.h" />
+    <ClInclude Include="Core\ServerStatus.h" />
+    <ClInclude Include="Core\Singleton.h" />
+    <ClInclude Include="Core\Switcher.h" />
+    <ClInclude Include="Core\UInt128.h" />
+    <ClInclude Include="Core\Util.h" />
+    <ClInclude Include="String\Calculator.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Base.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Server_Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Server_Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Server_Debug_In_Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Console\Console.cpp" />
+    <ClCompile Include="Console\CursesTerminal.cpp" />
+    <ClCompile Include="CrashDump\CrashDumpHandler.cpp" />
+    <ClCompile Include="Crypto\Crypto.cpp" />
+    <ClCompile Include="Crypto\Jwt.cpp" />
+    <ClCompile Include="Excel\Sheet-Common.cpp" />
+    <ClCompile Include="Excel\Sheet-Const.cpp" />
+    <ClCompile Include="Excel\Sheet-Enum.cpp" />
+    <ClCompile Include="Excel\ValueType.cpp" />
+    <ClCompile Include="Excel\XLSXReader.cpp" />
+    <ClCompile Include="Json\JsonWrapper.cpp" />
+    <ClCompile Include="ObjID\ContentID.cpp" />
+    <ClCompile Include="CrashDump\CrashHandler.cpp" />
+    <ClCompile Include="Core\Dir.cpp" />
+    <ClCompile Include="Core\FileSystem.cpp" />
+    <ClCompile Include="Json\JsonHelper.cpp" />
+    <ClCompile Include="Core\MASK.cpp" />
+    <ClCompile Include="Core\MemoryLeak.cpp" />
+    <ClCompile Include="Core\Multiplexer.cpp" />
+    <ClCompile Include="ObjID\ObjID64.cpp" />
+    <ClCompile Include="Core\PerformanceTimer.cpp" />
+    <ClCompile Include="Core\ProtocolBlock.cpp" />
+    <ClCompile Include="Core\RealTimeClock.cpp" />
+    <ClCompile Include="Core\ServerStatus.cpp" />
+    <ClCompile Include="String\String.cpp" />
+    <ClCompile Include="Core\Util.cpp" />
+    <ClCompile Include="Core\ZipHelper.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

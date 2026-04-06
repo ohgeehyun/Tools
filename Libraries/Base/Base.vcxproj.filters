@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Core">
+      <UniqueIdentifier>{0d88f338-b052-457c-bf63-0a3f03b64276}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PathFind">
+      <UniqueIdentifier>{74b6d248-962f-4381-93ce-83aceefb0fce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="QuadTree">
+      <UniqueIdentifier>{342e3305-747f-45ad-bc0c-18bfb19c80cf}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DefType.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\RandomDevice.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\Singleton.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\UInt128.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\Util.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\Container.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Base.h" />
+    <ClInclude Include="Core\Rect.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\MemoryLeak.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="CrashDump\CrashHandler.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\ServerStatus.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\Switcher.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\ObjectPool.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjID\ObjID.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\RealTimeClock.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\EnumHash.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\ProcessLock.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\RangeAdapter.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Json\JsonHelper.h" />
+    <ClInclude Include="ObjID\ContentID.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\MASK.h" />
+    <ClInclude Include="Core\Instance.h" />
+    <ClInclude Include="Core\CmdTarget.h" />
+    <ClInclude Include="Core\EnumHelper.h" />
+    <ClInclude Include="ObjID\ObjID64.h" />
+    <ClInclude Include="BehaviorTree\BT_Task.h" />
+    <ClInclude Include="BehaviorTree\BT_Decorator.h" />
+    <ClInclude Include="BehaviorTree\BT_Composite.h" />
+    <ClInclude Include="BehaviorTree\BT_Builder.h" />
+    <ClInclude Include="Core\Int2Type.h" />
+    <ClInclude Include="Core\FileSystem.h" />
+    <ClInclude Include="String\String.h" />
+    <ClInclude Include="Core\Vector3.h" />
+    <ClInclude Include="Core\SpinLock.h" />
+    <ClInclude Include="Core\ZipHelper.h" />
+    <ClInclude Include="Core\Dir.h" />
+    <ClInclude Include="Core\Multiplexer.h" />
+    <ClInclude Include="Core\ProtocolBlock.h" />
+    <ClInclude Include="Core\KeyManager.h" />
+    <ClInclude Include="Core\PerformanceTimer.h" />
+    <ClInclude Include="Console\CursesTerminal.h" />
+    <ClInclude Include="Console\Console.h" />
+    <ClInclude Include="CrashDump\CrashDumpHandler.h" />
+    <ClInclude Include="Crypto\Crypto.h" />
+    <ClInclude Include="Crypto\Jwt.h" />
+    <ClInclude Include="Excel\XLSXReader.h" />
+    <ClInclude Include="Excel\Sheet-Enum.h" />
+    <ClInclude Include="Excel\Sheet-Const.h" />
+    <ClInclude Include="Excel\Sheet-Common.h" />
+    <ClInclude Include="Excel\ValueType.h" />
+    <ClInclude Include="Calendar\Calendar.h" />
+    <ClInclude Include="Json\JsonWrapper.h" />
+    <ClInclude Include="String\Calculator.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Core\Util.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Base.cpp" />
+    <ClCompile Include="Core\MemoryLeak.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="CrashDump\CrashHandler.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\ServerStatus.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\RealTimeClock.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Json\JsonHelper.cpp" />
+    <ClCompile Include="ObjID\ContentID.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\MASK.cpp" />
+    <ClCompile Include="ObjID\ObjID64.cpp" />
+    <ClCompile Include="Core\FileSystem.cpp" />
+    <ClCompile Include="String\String.cpp" />
+    <ClCompile Include="Core\ZipHelper.cpp" />
+    <ClCompile Include="Core\Dir.cpp" />
+    <ClCompile Include="Core\Multiplexer.cpp" />
+    <ClCompile Include="Core\ProtocolBlock.cpp" />
+    <ClCompile Include="Core\PerformanceTimer.cpp" />
+    <ClCompile Include="Console\CursesTerminal.cpp" />
+    <ClCompile Include="Console\Console.cpp" />
+    <ClCompile Include="CrashDump\CrashDumpHandler.cpp" />
+    <ClCompile Include="Crypto\Crypto.cpp" />
+    <ClCompile Include="Crypto\Jwt.cpp" />
+    <ClCompile Include="Excel\XLSXReader.cpp" />
+    <ClCompile Include="Excel\Sheet-Common.cpp" />
+    <ClCompile Include="Excel\ValueType.cpp" />
+    <ClCompile Include="Excel\Sheet-Const.cpp" />
+    <ClCompile Include="Excel\Sheet-Enum.cpp" />
+    <ClCompile Include="Json\JsonWrapper.cpp" />
+  </ItemGroup>
+</Project>

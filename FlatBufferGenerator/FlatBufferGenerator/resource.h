@@ -1,0 +1,31 @@
+﻿//{{NO_DEPENDENCIES}}
+// Microsoft Visual C++에서 생성한 포함 파일입니다.
+// FlatBufferGenerator.rc에서 사용되고 있습니다.
+//
+#define IDD_FLATBUFFERGENERATOR_DIALOG  102
+#define IDR_MAINFRAME                   128
+#define IDC_SECTION_LIST                1000
+#define IDC_SECTION_COLUMN_LIST         1001
+#define IDC_INPUT_BUTTON                1100
+#define IDC_INPUT_EDIT                  1101
+#define IDC_OUTPUT_BUTTON               1200
+#define IDC_OUTPUT_EDIT                 1201
+#define IDC_SELECT_OUTPUT_FOLDER        1300
+#define IDC_OPEN_OUTPUT_FOLDER          1301
+#define IDC_GENERATE                    1302
+
+#define IDC_SERVER_RADIO                1400
+#define IDC_CLIENT_RADIO                1401
+#define IDC_SERVER_GROUP                1402
+#define IDC_VERSION_CHECKBOX            1403
+
+// Next default values for new objects
+// 
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+#define _APS_NEXT_RESOURCE_VALUE        130
+#define _APS_NEXT_COMMAND_VALUE         32771
+#define _APS_NEXT_CONTROL_VALUE         1004
+#define _APS_NEXT_SYMED_VALUE           101
+#endif
+#endif

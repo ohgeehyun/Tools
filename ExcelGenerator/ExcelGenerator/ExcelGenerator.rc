@@ -1,0 +1,241 @@
+﻿// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+#include "verrsrc.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어(대한민국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "#include ""verrsrc.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#include ""res\\ExcelGenerator.rc2""  // Microsoft Visual C++ 이외의 다른 도구에서 편집한 리소스입니다.\r\n"
+    "#include ""l.KOR\\afxres.rc""      // 표준 구성 요소\r\n"
+    "#if !defined(_AFXDLL)\r\n"
+    "#include ""l.KOR\\afxribbon.rc""   // MFC 리본 및 컨트롤 막대 리소스\r\n"
+    "#endif\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\ExcelGenerator.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_EXCELGENERATOR_DIALOG DIALOGEX 0, 0, 399, 408
+STYLE DS_SETFONT | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "ExcelGenerator"
+FONT 8, "Microsoft Sans Serif", 400, 0, 0x0
+BEGIN
+    PUSHBUTTON      "저장폴더 열기", IDC_OPEN_OUTPUT_FOLDER, 7, 374, 80, 24
+    PUSHBUTTON      "전체 코드 생성", IDC_CODEALL, 326, 374, 66, 24
+    CONTROL         "", IDC_SECTION_LIST, "SysListView32", LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP, 7, 102, 116, 265
+    CONTROL         "", IDC_SECTION_COLUMN_LIST, "SysListView32", LVS_REPORT | LVS_SINGLESEL | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP, 128, 102, 264, 266
+
+    LTEXT           "엑셀파일", IDC_STATIC, 16, 17, 98, 12
+    EDITTEXT        IDC_FILE_NAME, 125, 14, 216, 14, ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "파일...", IDC_SELECT_FILE, 347, 14, 36, 14  
+
+
+    LTEXT           "CommonEnum 폴더", IDC_STATIC, 15, 34, 98, 12
+    EDITTEXT        IDC_COMMON_ENUM_FOLDER, 125, 33, 216, 14, ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "폴더...", IDC_SELECT_COMMON_ENUM_FOLDER, 347, 33, 36, 14
+
+
+    LTEXT           "저장 폴더", IDC_STATIC, 15, 53, 98, 12
+    EDITTEXT        IDC_OUTPUT_FOLDER, 125, 52, 216, 14, ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "폴더...", IDC_SELECT_OUTPUT_FOLDER, 347, 52, 36, 14
+
+    LTEXT           "CS Enum 저장 폴더", IDC_STATIC, 15, 72, 98, 12
+    EDITTEXT        IDC_CS_ENUM_OUTPUT_FOLDER, 125, 71, 216, 14, ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "폴더...", IDC_SELECT_CS_ENUM_FOLDER, 347, 71, 36, 14
+
+    LTEXT           "CS Json 저장 폴더", IDC_STATIC, 15, 91, 98, 12
+    EDITTEXT        IDC_CS_JSON_OUTPUT_FOLDER, 125, 90, 216, 14, ES_AUTOHSCROLL | ES_READONLY
+    PUSHBUTTON      "폴더...", IDC_SELECT_CS_JSON_FOLDER, 347, 90, 36, 14
+
+    PUSHBUTTON      "전체 Json 생성", IDC_JSONALL, 259, 374, 66, 24
+END
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041204B0"
+        BEGIN
+            VALUE "CompanyName", "TODO: <회사 이름>"
+            VALUE "FileDescription", "ExcelGenerator"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "ExcelGenerator.exe"
+            VALUE "LegalCopyright", "TODO: (c) <회사 이름>.  All rights reserved."
+            VALUE "OriginalFilename", "ExcelGenerator.exe"
+            VALUE "ProductName", "TODO: <제품 이름>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_EXCELGENERATOR_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 392
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 348
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_EXCELGENERATOR_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0,
+
+    // 파일 라인
+    0, 0, 100, 0,          // IDC_FILE_NAME          (가로 확장)
+    100, 0, 0, 0,          // IDC_SELECT_FILE        (오른쪽으로 이동만)
+
+    // CommonEnum 라인
+    0, 0, 100, 0,          // IDC_COMMON_ENUM_FOLDER
+    100, 0, 0, 0,          // IDC_SELECT_COMMON_ENUM_FOLDER
+
+    // 저장 폴더 라인
+    0, 0, 100, 0,          // IDC_OUTPUT_FOLDER
+    100, 0, 0, 0,          // IDC_SELECT_OUTPUT_FOLDER
+
+    // CS Enum 라인
+    0, 0, 100, 0,          // IDC_CS_ENUM_OUTPUT_FOLDER
+    100, 0, 0, 0,          // IDC_SELECT_CS_ENUM_FOLDER
+
+    // CS Json 라인
+    0, 0, 100, 0,          // IDC_CS_JSON_OUTPUT_FOLDER
+    100, 0, 0, 0,          // IDC_SELECT_CS_JSON_FOLDER
+
+    // 리스트뷰(둘 다 가로/세로 확장)
+    0, 0, 100, 100,        // IDC_SECTION_LIST
+    0, 0, 100, 100,        // IDC_SECTION_COLUMN_LIST
+
+    // 하단 버튼들: 위치만 따라가고 크기는 고정
+    100, 100, 0, 0,        // IDC_JSONALL    (우하단)
+    100, 100, 0, 0,        // IDC_CODEALL    (우하단)
+    0, 100, 0, 0         // IDC_OPEN_OUTPUT_FOLDER (좌하단)
+END
+
+#endif    // 한국어(대한민국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#include "res\ExcelGenerator.rc2"  // Microsoft Visual C++ 이외의 다른 도구에서 편집한 리소스입니다.
+#include "l.KOR\afxres.rc"      // 표준 구성 요소
+#if !defined(_AFXDLL)
+#include "l.KOR\afxribbon.rc"   // MFC 리본 및 컨트롤 막대 리소스
+#endif
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
